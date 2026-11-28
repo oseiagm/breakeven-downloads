@@ -1,0 +1,32 @@
+{
+  "name": "Breakeven",
+  "identifier": "live.breakeven.source",
+  "subtitle": "Break-even after every fee",
+  "website": "https://breakeven.live",
+  "iconURL": "https://raw.githubusercontent.com/oseiagm/breakeven-downloads/main/icon.png",
+  "tintColor": "26399C",
+  "apps": [
+    {
+      "name": "Breakeven",
+      "bundleIdentifier": "live.breakeven.app",
+      "developerName": "Breakeven",
+      "subtitle": "Break-even after every fee",
+      "localizedDescription": "Your break-even, profit and alerts after every buying and selling fee on the Ghana Stock Exchange, to the pesewa. Informational only, not investment advice.",
+      "iconURL": "https://raw.githubusercontent.com/oseiagm/breakeven-downloads/main/icon.png",
+      "tintColor": "26399C",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "2",
+          "date": "2026-11-28T10:07:47Z",
+          "size": 9762584,
+          "downloadURL": "https://github.com/oseiagm/breakeven-downloads/releases/download/ios/Breakeven.ipa",
+          "minOSVersion": "15.0",
+          "localizedDescription": "Build 2."
+        }
+      ]
+    }
+  ],
+  "news": []
+}
