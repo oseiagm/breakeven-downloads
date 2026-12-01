@@ -18,12 +18,12 @@
       "versions": [
         {
           "version": "1.0.0",
-          "buildVersion": "2",
-          "date": "2026-11-28T10:07:47Z",
-          "size": 9762584,
+          "buildVersion": "3",
+          "date": "2026-12-01T20:29:46Z",
+          "size": 9764877,
           "downloadURL": "https://github.com/oseiagm/breakeven-downloads/releases/download/ios/Breakeven.ipa",
           "minOSVersion": "15.0",
-          "localizedDescription": "Build 2."
+          "localizedDescription": "Build 3."
         }
       ]
     }
